@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://petportraits.us.com/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Pet Painting Hub -->
+  <url>
+    <loc>https://petportraits.us.com/pet-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Dog Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/dog/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Cat Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/cat/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Puppy Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/puppy/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Kitten Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/kitten/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Rabbit Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/rabbit/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Bunny Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/bunny/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Hamster Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/hamster/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Guinea Pig Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/guinea-pig/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Ferret Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/ferret/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Hedgehog Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/hedgehog/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Chinchilla Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/chinchilla/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Rat Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/rat/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Mouse Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/mouse/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Gerbil Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/gerbil/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sugar Glider Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/sugar-glider/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Parrot Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/parrot/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Macaw Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/macaw/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Cockatiel Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/cockatiel/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Lovebird Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/lovebird/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Canary Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/canary/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Finch Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/finch/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Budgie Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/budgie/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- African Grey Parrot Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/african-grey-parrot/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pigeon Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/pigeon/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Dove Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/dove/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Horse Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/horse/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pony Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/pony/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Cow Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/cow/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Calf Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/calf/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Goat Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/goat/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sheep Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/sheep/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Pig Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/pig/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Donkey Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/donkey/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Alpaca Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/alpaca/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Llama Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/llama/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Turtle Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/turtle/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Tortoise Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/tortoise/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Lizard Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/lizard/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Gecko Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/gecko/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Iguana Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/iguana/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Snake Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/snake/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Bearded Dragon Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/bearded-dragon/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Chameleon Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/chameleon/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Frog Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/frog/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Axolotl Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/axolotl/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Goldfish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/goldfish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Betta Fish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/betta-fish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Koi Fish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/koi-fish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Angelfish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/angelfish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Clownfish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/clownfish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Guppy Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/guppy/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Discus Fish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/discus-fish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Shark Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/shark/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Dolphin Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/dolphin/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Whale Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/whale/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Fox Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/fox/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Wolf Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/wolf/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Lion Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/lion/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Tiger Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/tiger/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Leopard Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/leopard/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Cheetah Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/cheetah/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Panther Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/panther/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Bear Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/bear/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Polar Bear Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/polar-bear/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Panda Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/panda/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Koala Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/koala/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Kangaroo Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/kangaroo/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Elephant Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/elephant/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Giraffe Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/giraffe/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Zebra Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/zebra/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Hippo Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/hippo/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Rhino Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/rhino/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Deer Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/deer/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Moose Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/moose/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Elk Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/elk/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Owl Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/owl/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Eagle Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/eagle/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Hawk Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/hawk/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Falcon Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/falcon/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Peacock Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/peacock/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Flamingo Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/flamingo/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Swan Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/swan/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Duck Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/duck/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Goose Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/goose/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Penguin Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/penguin/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Toucan Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/toucan/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Hummingbird Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/hummingbird/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Crocodile Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/crocodile/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Alligator Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/alligator/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Sea Turtle Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/sea-turtle/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Octopus Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/octopus/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Jellyfish Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/jellyfish/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Seahorse Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/seahorse/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Otter Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/otter/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Seal Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/seal/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Walrus Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/walrus/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Monkey Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/monkey/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Gorilla Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/gorilla/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Chimpanzee Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/chimpanzee/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Orangutan Watercolor Painting -->
+  <url>
+    <loc>https://petportraits.us.com/orangutan/watercolor-painting</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>

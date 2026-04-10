@@ -1,0 +1,26 @@
+# Robots.txt for petportraits.us.com
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://petportraits.us.com/sitemap.xml
+
+# Disallow admin pages
+Disallow: /admin/
+Disallow: /admin/*
+
+# Allow all SEO pages
+Allow: /pet-painting
+Allow: /dogs/
+Allow: /cats/
+Allow: /horses/
+Allow: /birds/
+Allow: /rabbits/
+Allow: /blog/
+Allow: /gallery
+
+# Allow all animal watercolor painting pages
+Allow: /*/watercolor-painting
+
+# Crawl-delay (optional, for polite bots)
+Crawl-delay: 1

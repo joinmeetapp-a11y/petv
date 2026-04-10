@@ -1,0 +1,7 @@
+{
+  "name": "Watercolor Transform",
+  "description": "Transform your pet photos into stunning watercolor and oil masterpieces using advanced AI. Experience the magic of digital artistry in seconds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

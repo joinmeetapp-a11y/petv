@@ -1,0 +1,22 @@
+{
+  "name": "watercolor-transform",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix petpainting-main run dev",
+    "convex:dev": "npm --prefix petpainting-main run convex:dev",
+    "build": "npm --prefix petpainting-main run build",
+    "preview": "npm --prefix petpainting-main run preview",
+    "seo:generate": "npm --prefix petpainting-main run seo:generate",
+    "seo:images": "npm --prefix petpainting-main run seo:images",
+    "seo:sitemap": "npm --prefix petpainting-main run seo:sitemap",
+    "seo:image-sitemap": "npm --prefix petpainting-main run seo:image-sitemap",
+    "seo:index": "npm --prefix petpainting-main run seo:index",
+    "seo:all": "npm --prefix petpainting-main run seo:all",
+    "deploy": "npm --prefix petpainting-main run deploy"
+  },
+  "dependencies": {
+    "convex": "^1.34.1"
+  }
+}

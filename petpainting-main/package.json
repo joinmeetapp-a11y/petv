@@ -1,0 +1,35 @@
+{
+  "name": "watercolor-transform",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "convex:dev": "npx convex dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seo:generate": "node scripts/generateAll.cjs",
+    "seo:images": "node scripts/generateAnimalImages.cjs",
+    "seo:sitemap": "node scripts/generateSitemap.cjs",
+    "seo:image-sitemap": "node scripts/generateImageSitemap.cjs",
+    "seo:index": "node scripts/pingSearchEngines.cjs",
+    "seo:all": "npm run seo:generate && npm run build",
+    "deploy": "npm run seo:all && firebase deploy && npm run seo:index"
+  },
+  "dependencies": {
+    "@auth/core": "^0.37.0",
+    "@convex-dev/auth": "^0.0.91",
+    "canvas": "^3.2.1",
+    "convex": "^1.31.6",
+    "openai": "^6.16.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
